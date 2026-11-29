@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/375ba8dc-4993-4ca8-8f8c-2e68b52a251c" /># HealOps
+# HealOps
 
 An Automated Failure Detection and Self-Healing Platform for Cloud Applications
 
@@ -31,4 +31,3 @@ Build a system that automatically detects, repairs and reports failures in a clo
 - [x] Repository created
 - [ ] Folder structure
 - [ ] Sample service with /health endpoint
-
