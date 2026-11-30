@@ -28,6 +28,11 @@ Build a system that automatically detects, repairs and reports failures in a clo
 - Weeks 5-16: monitoring, auto-repair, ML detection, dashboard, chaos testing
 
 ## Status
+## Status
 - [x] Repository created
-- [ ] Folder structure
-- [ ] Sample service with /health endpoint
+- [x] Folder structure
+- [x] Sample API with /health and /metrics
+- [x] Failure simulation endpoints
+- [x] Auto-healer (detect and repair) working locally
+- [ ] Docker
+- [ ] AWS deployment with Terraform
